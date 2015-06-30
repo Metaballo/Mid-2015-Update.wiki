@@ -39,6 +39,6 @@ As of now this is my plan to bring revenue into our community, into our business
 
 Thank you for your time and I love you all
 
-**Morgan Rockwell**
-**Founder, President & Lead Developer**
-**Bitcoin Kinetics Inc.**
+* **Morgan Rockwell**
+* **Founder, President & Lead Developer**
+* **Bitcoin Kinetics Inc.**
