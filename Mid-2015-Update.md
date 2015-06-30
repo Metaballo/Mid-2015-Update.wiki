@@ -34,9 +34,11 @@ Help us start the next phase, once I own the building ($25,000 MORE) I will be b
 
 Once this is operational I will be building a 3 story night club, music venue, tattoo parlor and smoking lounge behind the cafe in our 3000sqft yard. It will be a tron high tech place of the future with a full liquor licence, stage and dj booth and a perfect party environment for the Bitcoin friendly customer.
 This night club will be called Merkle Trees www.MerkleTrees.com
+
 As of now this is my plan to bring revenue into our community, into our business and bring attention to the lake that needs tourism now, its the largest lake in the state. I own 21,000,000 LAKECOIN and this is the way we can fund the entire Blockchain Valley plan by branding the lake currency the Blockchain Valley token of investment. I know this is alot to take in, but it is what is happening now, as you are all investors now, i need you to own this and make it profitable, work for this business, invest more in it, and encourage others to come work for us, donate to us and invest in the plans we have set forward for the entire state of california and the world as a whole.
 
-Thank you for your time and I love you all...
-Morgan Rockwell
-Founder, President & Lead Developer
-Bitcoin Kinetics Inc.
+Thank you for your time and I love you all
+
+**Morgan Rockwell**
+**Founder, President & Lead Developer**
+**Bitcoin Kinetics Inc.**
